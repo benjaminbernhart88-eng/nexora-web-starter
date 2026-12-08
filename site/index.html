@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es-GT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#302820">
+<title>Café Monte Alto | Café de especialidad en Xela</title>
+<meta name="description" content="Café de especialidad, pan recién horneado y desayunos en Xela. Demostración de NEXORA WEB.">
+<meta name="robots" content="noindex,follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Café Monte Alto | Café de especialidad en Xela">
+<meta property="og:description" content="Café de especialidad, pan recién horneado y desayunos en Xela.">
+<link rel="icon" href="./assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./styles.css">
+<script type="module" src="./app.js"></script>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="masthead">
+  <div class="wrap masthead-inner">
+    <a href="#inicio" class="brand"><img data-logo width="40" height="40" alt=""><span data-name>Café Monte Alto</span></a>
+    <nav aria-label="Navegación principal"><a href="#menu">Menú</a><a href="#galeria">Galería</a><a href="#visita">Visítanos</a></nav>
+  </div>
+</header>
+<main id="contenido">
+  <p id="status" class="status wrap" role="status">Cargando la carta y la información del café…</p>
+  <noscript><p class="wrap">Activa JavaScript para consultar la carta, los horarios y la información de visita.</p></noscript>
+  <section id="inicio" class="hero" hidden>
+    <img id="hero-photo" class="hero-photo" fetchpriority="high" width="1600" height="900" alt="">
+    <div class="hero-content wrap"><p class="eyebrow" id="hero-eyebrow"></p><h1 id="hero-title"></h1><p id="hero-text"></p>
+    <div class="actions"><a class="button primary" href="#menu">Ver el menú <span aria-hidden="true">↓</span></a><a class="button outline" href="#visita">Planear mi visita</a></div></div>
+  </section>
+  <section class="story wrap section" id="historia" hidden>
+    <div><p class="eyebrow">NUESTRA HISTORIA</p><h2 id="story-title"></h2><p id="story-text"></p></div>
+    <img id="story-photo" loading="lazy" width="720" height="510" alt="">
+  </section>
+  <section class="menu section" id="menu" aria-labelledby="menu-title" hidden>
+    <div class="wrap"><p class="eyebrow">LA CARTA</p><h2 id="menu-title">Algo rico para cada pausa.</h2><p id="demo-prices" hidden>Menú de demostración con precios ficticios en quetzales.</p>
+    <div class="menu-controls" role="group" aria-label="Filtrar el menú" id="menu-controls"></div><div id="menu-results"></div></div>
+  </section>
+  <section class="wrap section gallery" id="galeria" hidden>
+    <p class="eyebrow">EL ESPACIO</p><h2 id="gallery-title"></h2><div id="photos"></div>
+  </section>
+  <section class="visit section" id="visita" hidden>
+    <div class="wrap visit-grid"><div><p class="eyebrow">VEN A VERNOS</p><h2 id="visit-title"></h2><p id="address"></p><p id="demo-location" hidden>Ubicación de referencia para esta demostración.</p>
+    <div class="actions"><a class="button primary" id="map-link" rel="noopener noreferrer" target="_blank">Abrir mapa <span aria-hidden="true">↗</span><span class="sr-only"> (nueva pestaña)</span></a><a class="button outline" id="whatsapp" rel="noopener noreferrer" target="_blank">Escribir por WhatsApp<span class="sr-only"> (nueva pestaña)</span></a></div></div>
+    <div class="visit-info"><div><h3>Horarios</h3><dl id="hours"></dl></div><div><h3>Contacto</h3><ul id="contact"></ul><p id="demo-contact" hidden>Contacto comercial pendiente de configurar en la demo.</p></div></div></div>
+  </section>
+</main>
+<footer class="footer" hidden><div class="wrap"><a href="#inicio" class="brand"><span data-name></span></a><small id="footer-demo" hidden>Negocio ficticio · Una muestra de NEXORA WEB</small></div></footer>
+</body>
+</html>
+

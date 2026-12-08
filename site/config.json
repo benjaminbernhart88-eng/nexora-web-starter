@@ -1,0 +1,136 @@
+{
+  "demo": true,
+  "name": "Café Monte Alto",
+  "logo": "./assets/logo.svg",
+  "colors": {
+    "ink": "#282019",
+    "paper": "#faf5ea",
+    "soft": "#efe5d3",
+    "accent": "#67402d",
+    "dark": "#302820",
+    "light": "#fff8eb"
+  },
+  "description": "Café de especialidad, pan recién horneado y desayunos para disfrutar sin prisa en Xela. Demostración de NEXORA WEB.",
+  "hero": {
+    "eyebrow": "CAFÉ DE ESPECIALIDAD · XELA",
+    "title": "Buen café.\nMejores pausas.",
+    "text": "Café guatemalteco de especialidad, pan recién horneado y un lugar para bajar el ritmo.",
+    "src": "./assets/interior.webp",
+    "small": "./assets/interior-640.webp",
+    "alt": "Mesas de madera y plantas en un interior de cafetería iluminado por la ventana"
+  },
+  "story": {
+    "title": "Una pausa al estilo de Xela.",
+    "text": "En Monte Alto, el aroma del café y el del pan recién horneado se encuentran desde temprano. Aquí puedes empezar el día con un desayuno, conversar con alguien querido o quedarte un rato más con tu taza favorita.",
+    "src": "./assets/coffee.webp",
+    "alt": "Taza de café con donas sobre una mesa"
+  },
+  "menu": [
+    {
+      "name": "Café",
+      "items": [
+        [
+          "Espresso",
+          "Extracción corta, intensa y aromática",
+          14
+        ],
+        [
+          "Cappuccino",
+          "Espresso, leche vaporizada y espuma sedosa",
+          22
+        ],
+        [
+          "Latte de panela",
+          "Espresso, leche y un toque de panela",
+          26
+        ],
+        [
+          "Cold brew",
+          "Infusión lenta servida sobre hielo",
+          28
+        ]
+      ]
+    },
+    {
+      "name": "Desayunos",
+      "items": [
+        [
+          "Tostada de aguacate",
+          "Pan artesanal, aguacate y huevo",
+          38
+        ],
+        [
+          "Desayuno de la casa",
+          "Huevos, frijoles, plátano y pan tostado",
+          45
+        ],
+        [
+          "Tazón de frutas",
+          "Fruta de temporada, yogur y granola",
+          34
+        ]
+      ]
+    },
+    {
+      "name": "Panadería",
+      "items": [
+        [
+          "Croissant de mantequilla",
+          "Hojaldrado, dorado y crujiente",
+          18
+        ],
+        [
+          "Rol de canela",
+          "Masa suave con canela y glaseado",
+          22
+        ],
+        [
+          "Pan de banano",
+          "Una rebanada con nueces tostadas",
+          20
+        ]
+      ]
+    }
+  ],
+  "gallery": [
+    {
+      "src": "./assets/interior.webp",
+      "alt": "Mesas y plantas de un interior de cafetería"
+    },
+    {
+      "src": "./assets/coffee.webp",
+      "alt": "Taza de café con donas sobre una mesa"
+    },
+    {
+      "src": "./assets/bakery.webp",
+      "alt": "Croissants y una taza roja de café sobre una mesa"
+    }
+  ],
+  "hours": [
+    [
+      "Lunes a viernes",
+      "7:30 a. m. – 7:00 p. m."
+    ],
+    [
+      "Sábado y domingo",
+      "8:00 a. m. – 6:00 p. m."
+    ]
+  ],
+  "location": {
+    "address": "Centro Histórico, zona 1",
+    "city": "Quetzaltenango, Guatemala",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Centro+Hist%C3%B3rico+Quetzaltenango+Guatemala",
+    "title": "Nos vemos en Xela."
+  },
+  "contact": {
+    "email": "",
+    "phone": "",
+    "whatsapp": "",
+    "message": "Hola, me gustaría consultar sobre su menú."
+  },
+  "seo": {
+    "title": "Café Monte Alto | Café de especialidad en Xela",
+    "canonical": ""
+  },
+  "galleryTitle": "Así se vive Monte Alto."
+}
