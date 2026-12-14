@@ -1,52 +1,47 @@
-# Café Monte Alto · NEXORA WEB Starter
+# NEXORA WEB — portafolio comercial y demos
 
-Plantilla estática para presentar una cafetería. Café Monte Alto es ficticio. El menú usa precios de ejemplo en quetzales y el mapa señala el Centro Histórico de Quetzaltenango.
+Sitio estático de presentación comercial para NEXORA WEB, con páginas de muestra para clientes. Los conceptos **Café Monte Alto** y **Norte Barber Studio** son ficticios; no son clientes ni negocios reales. Los datos de muestra de las demos deben reemplazarse antes de usarse en un negocio real.
 
-## Ejecutar
+## Ejecutar y validar
 
-Requiere Node.js 22 o posterior. En Windows, puedes usar `npm.cmd` si PowerShell restringe `npm.ps1`.
+Requiere Node.js 22 o posterior. En Windows:
 
 ```powershell
 npm.cmd start
+npm.cmd test
 npm.cmd run build
 npm.cmd run preview
 ```
 
-`start` sirve `site/` y `preview` sirve `dist/`. Ejecuta uno de los servidores a la vez en el puerto estándar 4189. Para simular GitHub Pages, inicia `preview` con `$env:PREVIEW_PREFIX='/nexora-web-starter'` y abre http://127.0.0.1:4189/nexora-web-starter/. Detén el servidor con Ctrl+C.
+`start` sirve `site/`; `preview` sirve la compilación `dist/`. Ambos usan el puerto 4189. Detén el servidor con Ctrl+C. La raíz `/` es la portada NEXORA; las demos están en `/demos/cafe/` y `/demos/barberia/`.
 
-## Cambiar los datos
+## Contenido
 
-| Campo en `site/config.json` | Qué controla |
-|---|---|
-| `name`, `logo`, `colors` | Nombre, icono, marca y seis colores hexadecimales. |
-| `hero`, `story`, `gallery`, `galleryTitle` | Textos, fotos y texto alternativo. Usa rutas relativas a la página. Si cambias el hero, cambia ambos tamaños o borra `hero.small`. |
-| `menu` | Categorías y listas de artículos `[nombre, descripción, precio]`. El precio es un número en GTQ. Mantén al menos una categoría. |
-| `hours`, `location` | Días y horas, título de visita, dirección, ciudad y enlace de Google Maps. |
-| `contact` | Correo, teléfono, WhatsApp internacional con `+` y texto inicial. En blanco, el canal correspondiente queda oculto. |
-| `description`, `seo`, `demo` | Metadatos del negocio y avisos de demostración. |
+- `site/index.html`, `landing.css`, `landing.js`: portada de NEXORA, servicios, beneficios, portafolio, proceso de contratación y contacto.
+- `site/demos/cafe/`: demostración de Café Monte Alto. Su `config.json` conserva el sistema de configuración de la plantilla, carta filtrable, horarios, ubicación y canales opcionales.
+- `site/demos/barberia/`: concepto independiente para Norte Barber Studio, con paleta, composición y contenido propios.
+- `site/assets/`: fotografías y fuentes reutilizadas por la demo del café y la portada.
+- `scripts/check.mjs`: comprobaciones locales de contenido, rutas, configuración, accesibilidad básica, recursos y diseño responsive.
 
-Al servir `site/`, guarda y recarga. En un host estático con acceso a archivos, reemplaza `config.json` y las imágenes correspondientes, sin recompilar. En GitHub Pages mediante Actions, edita `site/config.json` y ejecuta el workflow para transferir la versión actualizada. `build` prepara una copia estática y comprueba las rutas configuradas de las imágenes locales.
+La demo de barbería usa ilustraciones creadas con CSS y no depende de servicios de imágenes externos. Los nombres, precios, equipo y canales de contacto de ambas demos son ejemplos ficticios. El correo `.example` de la portada es un marcador y debe reemplazarse antes de compartir la página con clientes.
 
-Para lanzar la versión de un negocio, cambia `demo` a `false`, confirma dirección, horarios, carta, fotos y datos comerciales. Ajusta el título, descripción, robots y metadatos sociales iniciales en `site/index.html` junto con el JSON. Los lectores de metadatos que no ejecutan JavaScript usan el HTML inicial. El archivo tiene `noindex` para proteger la demo de indexación accidental.
+## Adaptar la demo de cafetería
 
-## GitHub Pages
+Edita `site/demos/cafe/config.json` para cambiar marca, colores, textos, fotos, carta, horarios, ubicación y canales comerciales. Conserva JSON válido. Consulta [GUIA_ADAPTACION.md](./GUIA_ADAPTACION.md) antes de preparar una versión para un cliente. Confirma con el cliente cada dato, foto y precio, y elimina las etiquetas de demo solo al sustituir todo el contenido ficticio.
 
-1. Tras aprobar el repositorio y su visibilidad, agrega el remoto y sube `main`.
-2. En **Settings → Pages → Source**, selecciona **GitHub Actions**.
-3. En **Actions → Publicar demo en GitHub Pages**, ejecuta el workflow desde `main`.
-4. Comprueba la URL que entrega `deploy-pages` y la carga de carta y fotos en la ruta final.
+Las fotos de `site/assets/` tienen sus fuentes y licencias anotadas abajo. Las fuentes Fraunces y Manrope conservan sus avisos SIL OFL 1.1. No se añadieron dependencias de paquetes.
 
-El workflow publica solo `dist/`. El repositorio incluye únicamente la demo, el código, sus recursos y estas instrucciones.
+## Publicación
+
+El workflow de GitHub Actions publica `dist/` como sitio estático. Configura GitHub Pages con **GitHub Actions** como origen y ejecuta el workflow desde `main`. Revisa las tres rutas en la URL final, especialmente las imágenes del café bajo su subruta. Estos cambios son locales; la publicación requiere una decisión y acción aparte.
 
 ## Material de terceros
 
-- `site/assets/interior.webp` y `interior-640.webp`: interior genérico con mesas y plantas, fotografía de [Hanna Lazar](https://unsplash.com/photos/cozy-cafe-interior-with-plants-and-wooden-furniture-Bufl04kUP2E). Fuente original: [images.unsplash.com/photo-1762770622112-4a708ce0d731](https://images.unsplash.com/photo-1762770622112-4a708ce0d731). [Licencia Unsplash](https://unsplash.com/license).
+- `site/assets/interior.webp` y `interior-640.webp`: interior sin personas ni marcas identificables, con mesas verdes y plantas, fotografía de [Polina Kuzovkova](https://unsplash.com/photos/an-empty-restaurant-with-green-tables-and-chairs--UL713I8tQk). Fuente original: [images.unsplash.com/photo-1692610845224-1995979c3001](https://images.unsplash.com/photo-1692610845224-1995979c3001). [Licencia Unsplash](https://unsplash.com/license).
 - `site/assets/coffee.webp`: taza de café y donas, fotografía de [Nathan Dumlao](https://unsplash.com/photos/a-cup-of-coffee-and-some-doughnuts-on-a-table-8pVJNR5iEQE). Fuente original: [images.unsplash.com/photo-1643245253882-581d40d1997b](https://images.unsplash.com/photo-1643245253882-581d40d1997b). [Licencia Unsplash](https://unsplash.com/license).
 - `site/assets/bakery.webp`: croissants y café en una mesa, fotografía de [Rhamely](https://unsplash.com/photos/croissants-and-a-cup-of-coffee-on-a-kitchen-table-AEEXmjO8GzE). Fuente original: [images.unsplash.com/photo-1672840084961-e423c2468d7a](https://images.unsplash.com/photo-1672840084961-e423c2468d7a). [Licencia Unsplash](https://unsplash.com/license).
-- Las páginas de las tres fotografías muestran el aviso de uso gratuito bajo la licencia Unsplash. Las fotos se presentan como ilustraciones de una cafetería ficticia, no representan el establecimiento real del usuario final. Las fuentes Fraunces y Manrope conservan sus licencias SIL OFL 1.1 en `site/assets/`. El icono del café es un SVG original de la plantilla.
+- Las fotos se integran como parte de las páginas de demostración, no se venden como archivos. Sus licencias se conservan por separado. El icono del café es un SVG original de la plantilla.
 
 ## Licencia del código
 
 La licencia del código está pendiente de decisión. La publicación del repositorio no concede por sí sola permiso para reutilizar, redistribuir o vender el código fuera de los derechos que reconozcan la ley y los términos de GitHub. Los recursos de terceros conservan sus propias licencias.
-
-
